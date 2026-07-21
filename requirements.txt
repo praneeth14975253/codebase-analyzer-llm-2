@@ -1,0 +1,6 @@
+gitpython
+python-dotenv
+langchain
+langchain-openai
+langchain-text-splitters
+openai
